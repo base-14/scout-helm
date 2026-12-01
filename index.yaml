@@ -92,6 +92,27 @@ entries:
   scout-collector:
   - apiVersion: v2
     appVersion: 0.5.9
+    created: '2026-12-01T09:33:43.452553512Z'
+    dependencies:
+    - alias: agent-collector
+      condition: scout.agent.enabled
+      name: opentelemetry-collector
+      repository: https://open-telemetry.github.io/opentelemetry-helm-charts
+      version: 0.129.0
+    - alias: daemon-collector
+      condition: scout.daemon.enabled
+      name: opentelemetry-collector
+      repository: https://open-telemetry.github.io/opentelemetry-helm-charts
+      version: 0.129.0
+    description: A Helm chart for Scout Collector for Kubernetes
+    digest: 4f2f22c6340b434ee95e8233fc765fcf72316af834036f17e2d7aa12173ce151
+    name: scout-collector
+    type: application
+    urls:
+    - https://github.com/base-14/scout-helm/releases/download/scout-collector-0.11.1/scout-collector-0.11.1.tgz
+    version: 0.11.1
+  - apiVersion: v2
+    appVersion: 0.5.9
     created: '2026-11-02T10:42:58.613852949Z'
     dependencies:
     - alias: agent-collector
@@ -1419,4 +1440,4 @@ entries:
     urls:
     - https://github.com/base-14/scout-helm/releases/download/scout-operator-0.1.0/scout-operator-0.1.0.tgz
     version: 0.1.0
-generated: '2026-11-16T14:10:47.529763+00:00'
+generated: '2026-12-01T10:20:59.103702+00:00'
