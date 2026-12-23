@@ -1296,6 +1296,22 @@ entries:
     version: 0.1.1
   scout-operator:
   - apiVersion: v2
+    appVersion: 0.1.24
+    created: '2026-12-23T04:41:26.306181206Z'
+    dependencies:
+    - condition: keda.enabled
+      name: keda
+      repository: https://kedacore.github.io/charts
+      version: 2.21.1
+    description: "A Helm chart for Scout Operator \u2014 full-cluster presets, supervised\
+      \ collectors, and OpenTelemetry auto-instrumentation"
+    digest: 58a6319f4418ec992a071f3f4bc119df82b4e9e051de7c97092f9cc954bb2cff
+    name: scout-operator
+    type: application
+    urls:
+    - https://github.com/base-14/scout-helm/releases/download/scout-operator-0.1.21/scout-operator-0.1.21.tgz
+    version: 0.1.21
+  - apiVersion: v2
     appVersion: 0.1.23
     created: '2026-12-09T09:07:09.89814749Z'
     dependencies:
@@ -1546,4 +1562,4 @@ entries:
     urls:
     - https://github.com/base-14/scout-helm/releases/download/scout-operator-0.1.0/scout-operator-0.1.0.tgz
     version: 0.1.0
-generated: '2026-12-09T12:58:59.916329+00:00'
+generated: '2026-12-23T04:46:55.466547+00:00'
